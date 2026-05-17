@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entre Flores Hostel</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo"><img src="images/L2.jpg" class="tamaño-log"></div>
+
+        <ul class="nav-links">
+            <li><a href="#hero">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="hero">
+            <div class="hero-content">
+                <h1>Entre Flores Hostel</h1>
+                <p>Descansa en el corazón de la Ruta de las Flores</p>
+                <a href="#contacto" class="btn">Reservar ahora</a>
+            </div>
+        </section>
+
+        <!-- NOSOTROS -->
+        <section class="nosotros" id="nosotros">
+            <div class="container">
+                <h2>Nosotros</h2>
+                <p>
+                    Entre Flores Hostel es un espacio acogedor ubicado en la Ruta de las Flores, El Salvador.
+                    Ofrecemos habitaciones cómodas, ambiente natural y experiencias auténticas.
+                </p>
+            </div>
+        </section>
+
+        <!-- SERVICIOS -->
+        <section class="servicios" id="servicios">
+            <div class="container">
+
+                <h2>Nuestros Servicios</h2>
+
+                <div class="cards">
+
+                    <div class="card">
+                        <i class="fas fa-bed"></i>
+                        <h3>Habitaciones cómodas</h3>
+                        <p>Dormitorios privados y compartidos.</p>
+                    </div>
+
+                    <div class="card">
+                        <i class="fas fa-wifi"></i>
+                        <h3>WiFi Gratis</h3>
+                        <p>Internet rápido en todo el hostal.</p>
+                    </div>
+
+                    <div class="card">
+                        <i class="fas fa-mountain"></i>
+                        <h3>Tours Locales</h3>
+                        <p>Explora la Ruta de las Flores.</p>
+                    </div>
+
+                    <div class="card">
+                        <i class="fas fa-utensils"></i>
+                        <h3>Desayuno incluido</h3>
+                        <p>Comida típica salvadoreña.</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- GALERÍAS -->
+        <section class="galeria" id="galeria">
+
+            <div class="container">
+
+                <h2>Instalaciones del Hostal</h2>
+                <div class="slider">
+                    <img id="hostal-slider" src="images/hostal1.png" alt="">
+                </div>
+
+                <h2>Paisajes Ruta de las Flores</h2>
+                <div class="slider">
+                    <img id="paisajes-slider" src="images/paisaje1.png" alt="">
+                </div>
+
+                <h2>Pueblos Mágicos</h2>
+                <div class="slider">
+                    <img id="pueblos-slider" src="images/pueblo1.png" alt="">
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FORMULARIO -->
+        <section class="contacto" id="contacto">
+
+            <div class="container">
+
+                <h2>Reserva tu habitación</h2>
+
+                <form id="formulario">
+
+                    <div class="form-group">
+                        <input type="text" id="nombre" placeholder="Nombre completo">
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Correo electrónico">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Fecha de entrada</label>
+                        <input type="date" id="entrada">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Fecha de salida</label>
+                        <input type="date" id="salida">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Número de personas</label>
+                        <input type="number" id="personas" value="1" min="1">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Tipo de habitación</label>
+                        <select id="habitacion">
+                            <option value="25">Compartida - $25</option>
+                            <option value="50">Privada - $50</option>
+                            <option value="80">Familiar - $80</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <textarea id="mensaje" placeholder="Comentarios"></textarea>
+                    </div>
+
+                    <div class="resultado">
+                        <h3>Total: $<span id="total">0</span></h3>
+                    </div>
+
+                    <button type="submit" class="btn">
+                        Confirmar Reserva
+                    </button>
+
+                    <button type="button" class="btn limpiar-btn" id="limpiarBtn">
+                        Limpiar formulario
+                    </button>
+
+                    <p id="successMessage"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Entre Flores Hostel | Ruta de las Flores</p>
+
+        <div class="socials">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+
+        <p>Diseñado con ❤️</p>
+    </footer>
+
+    <!-- MODAL -->
+    <div class="modal" id="modalLimpiar">
+
+        <div class="modal-content">
+
+            <h3>¿Deseas limpiar el formulario?</h3>
+
+            <p>Se borrarán todos los datos ingresados.</p>
+
+            <div class="modal-buttons">
+
+                <button id="confirmarLimpiar" class="btn">Sí, limpiar</button>
+
+                <button id="cancelarLimpiar" class="btn cancelar">Cancelar</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
+
+
+

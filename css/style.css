@@ -1,0 +1,467 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8f8f8;
+    color:#333;
+}
+
+/* NAVBAR */
+
+.navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background:transparent;
+    transition:0.3s;
+    z-index:1000;
+}
+
+.navbar.scrolled{
+    background:#2d5a27;
+    box-shadow:0 2px 10px rgba(0,0,0,0.2);
+}
+
+.logo{
+    color:white;
+    font-size:1.4rem;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.hamburger{
+    display:none;
+    color:white;
+    font-size:1.5rem;
+    cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url('https://images.unsplash.com/photo-1501785888041-af3ef285b470')
+        center/cover no-repeat;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:1.3rem;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:#ffb703;
+    color:black;
+    padding:12px 25px;
+    border-radius:5px;
+    text-decoration:none;
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* SECCIONES */
+
+section{
+    padding:100px 20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#2d5a27;
+}
+
+/* SERVICIOS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card i{
+    font-size:2rem;
+    color:#ffb703;
+    margin-bottom:15px;
+}
+
+/* GALERÍA */
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+/* FORMULARIO */
+
+form{
+    max-width:600px;
+    margin:auto;
+}
+
+.form-group{
+    margin-bottom:20px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+textarea{
+    height:150px;
+    resize:none;
+}
+
+.error{
+    color:red;
+    font-size:0.9rem;
+}
+
+#successMessage{
+    margin-top:15px;
+    color:green;
+    font-weight:bold;
+}
+
+/* FOOTER */
+
+footer{
+    background:#2d5a27;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.socials{
+    margin:15px 0;
+}
+
+.socials a{
+    color:white;
+    margin:0 10px;
+    font-size:1.3rem;
+}
+
+/* TABLET */
+
+@media(max-width:992px){
+
+    .cards{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .gallery-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .hero-content h1{
+        font-size:3rem;
+    }
+}
+
+/* MÓVIL */
+
+@media(max-width:768px){
+
+    .nav-links{
+        position:absolute;
+        top:80px;
+        right:0;
+        background:#2d5a27;
+        flex-direction:column;
+        width:100%;
+        text-align:center;
+        padding:20px;
+        display:none;
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+    .hamburger{
+        display:block;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+
+    .gallery-grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero-content h1{
+        font-size:2.2rem;
+    }
+
+    .navbar{
+        padding:20px;
+    }
+}
+
+
+/* -----Agregado------*/
+
+/* GALERÍAS */
+
+.slider {
+    width: 100%;
+    max-width: 800px;
+    margin: 20px auto 50px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+/* Tamaño original width :100% width: 100% */
+
+.slider img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: 1s;
+}
+
+/* FORMULARIO */
+
+.contacto form {
+    max-width: 600px;
+    margin: auto;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.form-group textarea {
+    height: 120px;
+}
+
+.resultado {
+    background: #f4f4f4;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.resultado h3 {
+    color: #2c7a4b;
+}
+
+.btn {
+    background: #2c7a4b;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background: #25663f;
+}
+
+
+
+
+/* =========================
+   BOTÓN LIMPIAR
+========================= */
+
+.limpiar-btn{
+    background:#d62828;
+    color:white;
+    margin-top:15px;
+    margin-left:10px;
+}
+
+.limpiar-btn:hover{
+    background:#b71c1c;
+}
+
+/* =========================
+   MODAL Probar sini borrar
+========================= */
+
+.modal{
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,0.6);
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    z-index:2000;
+}
+
+.modal.active{
+    display:flex;
+}
+
+.modal-content{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    width:90%;
+    max-width:450px;
+
+    text-align:center;
+
+    animation:modalFade 0.4s ease;
+}
+
+.modal-content h3{
+    margin-bottom:15px;
+    color:#2d5a27;
+}
+
+.modal-content p{
+    margin-bottom:25px;
+}
+
+.modal-buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+}
+
+.cancelar{
+    background:#777;
+    color:white;
+}
+
+.cancelar:hover{
+    background:#555;
+}
+
+/* ANIMACIÓN */
+
+@keyframes modalFade{
+
+    from{
+        opacity:0;
+        transform:translateY(-40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .modal-buttons{
+        flex-direction:column;
+    }
+
+    .limpiar-btn{
+        margin-left:0;
+        width:100%;
+    }
+}
+
+.tamaño-log{
+    width: 15%;
+    height: 15%;
+    border-radius: 50%;
+}
+
+
+
+
+
+
